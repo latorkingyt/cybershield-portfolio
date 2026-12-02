@@ -4,6 +4,8 @@
 
 **Protect Your Digital World. Stay One Step Ahead.**
 
+![CyberShield Application Preview](image.png)
+
 CyberShield is a student-developed cybersecurity platform designed to help users understand digital threats, recognize suspicious messages, inspect URLs and develop safer online habits.
 
 It combines an interactive React frontend with a Python FastAPI backend and an explainable, rule-based message analysis system.
@@ -83,27 +85,27 @@ The source-code repository is intentionally private. This repository serves as t
 CyberShield uses a separated frontend and backend architecture.
 
 ```text
-                 USER
-                   |
-                   v
-          React + Vite Frontend
-                   |
-          ---------------------
-          |                   |
-          v                   v
-     Local Analysis      Python API
-                              |
-                              v
-                       FastAPI Backend
-                              |
-                              v
-                      Rule-Based Analyzer
-                              |
-                              v
-                       JSON Response
-                              |
-                              v
-                      React Interface
+                         USER
+                           |
+                           v
+                  React + Vite Frontend
+                           |
+                 +---------+---------+
+                 |                   |
+                 v                   v
+           Local Analysis       Python API
+                                     |
+                                     v
+                              FastAPI Backend
+                                     |
+                                     v
+                             Rule-Based Analyzer
+                                     |
+                                     v
+                               JSON Response
+                                     |
+                                     v
+                              React Interface
 ```
 
 The frontend communicates with the Python backend through HTTP API requests.
